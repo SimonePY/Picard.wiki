@@ -1,1 +1,3 @@
-Welcome to the Picard wiki!
+# Locutus
+
+Locutus is a comprehensive Discord bot designed specifically for players of the online browser game Politics & War. This powerful bot is packed with features that enable players to streamline their gameplay experience, communicate with their alliances, and stay up-to-date with the latest game events. With Locutus, players can easily manage their in-game resources, coordinate military operations, and monitor their trade activities. The bot also provides real-time notifications of new game updates and events, ensuring that players are always in the loop. Whether you're a seasoned veteran or a new player, Locutus is the ultimate tool for enhancing your Politics & War experience.
